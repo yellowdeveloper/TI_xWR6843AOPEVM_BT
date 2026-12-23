@@ -1,0 +1,8 @@
+# This is an auto-generated file - do not add it to source-control
+
+CompileFlags:
+   CompilationDatabase: Release/.clangd
+   Compiler: "C:/ti/ti_cgt_arm_llvm_4.0.4.LTS/bin/tiarmclang.exe"
+
+Diagnostics:
+   Suppress: '*'

@@ -1,0 +1,11 @@
+#ifndef TI_RADAR_UUID_H
+#define TI_RADAR_UUID_H
+
+#define RADAR_UUID_BASE128(uuid) 0x9F, 0x80, 0x6C, 0x3A, 0xE5, 0x71, 0xD2, \
+0xB9, 0x31, 0x4F, 0x42, 0x8C, LO_UINT16(uuid), HI_UINT16(uuid), 0xB1, 0xA7
+
+#define RADAR_SERVICE_UUID    0x0001
+#define RADAR_RX_UUID         0x0002
+#define RADAR_TX_UUID         0x0003
+
+#endif
